@@ -24,7 +24,6 @@ issuesに、無改造状態からの表示・機能改修項目を登録して�
 ・[伝説の三国志NET](http://densetu.sakura.ne.jp/index.cgi)  
 ・[過去の更新履歴](https://w.atwiki.jp/densetu0net/sp/pages/208.html)  
 ・[伝説のcaptureと出力済のhtmlソース関連](https://github.com/kasetsubaby/kasetsu/tree/develop/densetu)  
-・[伝説のページ・機能一覧](https://docs.google.com/spreadsheets/d/1eRuSwAFHbOslU-BaY2fuEZzuQdtCc3U4GxJl4IITaaU/edit#gid=0)  
 ・[Slackのワークスペース](https://join.slack.com/t/densetu-3n/shared_invite/enQtODk1ODc3NzIyNjc4LWIyZmFlMDkzYmY2YjM2OTFlOTAyODNjNDA1MjJhNzJiMGIxNDUwMDBiODEwNmExNzc3OTE2MmFlYzhjYjU4NzE)  
 ・[BBS](https://jbbs.shitaraba.net/bbs/subject.cgi/netgame/16486/)
 ・[Twitterアカウント](https://twitter.com/kasebebii)  
